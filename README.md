@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @IamShika
 - 👀 I’m interested in bot coding and volleyball
-- 🌱 I’m currently learning python
+- 🌱 I’m currently working on school map website!
 - 💞️ I’m looking to collaborate on no
 - 📫 How to reach me : Discord : iam._shika, IG : iam._shika
 - 😄 Pronouns: He/him
