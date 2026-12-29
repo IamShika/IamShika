@@ -7,9 +7,14 @@
 - ⚡ Fun fact: I'm not good at coding (amateur) and I loveeeee python language.
 
 <p align="center">
-  <img src="docs/images/banner.webp" width="100%" alt="Heads Up. Your phone, by voice. A planet wakes up, hears &quot;heads up&quot; and turns orange.">
+  <a href="https://github.com/IamShika/heads-up">
+    <img src="https://github.com/IamShika/heads-up/blob/main/docs/images/banner.webp?raw=true" width="100%" alt="Heads Up. Your phone, by voice. A planet wakes up, hears &quot;heads up&quot; and turns orange.">
+  </a>
+  <br><br>
+  <a href="https://github.com/IamShika/heads-up">
+    <img src="https://img.shields.io/badge/github-repo-blue?logo=github" alt="Explore Heads Up">
+  </a>
 </p>
-[HeadsUp App](https://github.com/IamShika/heads-up)
 
 
 <!---
